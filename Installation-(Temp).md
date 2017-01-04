@@ -28,8 +28,6 @@
 
 ### Datenbank konfigurieren
 
-`sudo wget http://toschqlb.alfahosting.org/letter-safe/config.zip`
-
 `sudo nano config/db.php`
 
 `cd ..`

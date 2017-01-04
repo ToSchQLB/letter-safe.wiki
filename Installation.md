@@ -4,7 +4,7 @@
 
 ### Composer Asset Plugin Installieren
 
-`composer global require "fxp/composer-asset-plugin:^1.2.0"`
+`[sudo] composer global require "fxp/composer-asset-plugin:^1.2.0"`
 
 ### zum HTML Root verzeichnis gehen
 
@@ -24,7 +24,7 @@ _für Weiterentwicklung:_
 
 `cd letter-safe`
 
-`sudo composer install --no-dev`
+`[sudo] composer install --no-dev`
 
 _für Weiterentwicklung:_
 

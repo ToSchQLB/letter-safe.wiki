@@ -12,6 +12,10 @@
 
 ### Repo clonen
 
+`sudo git clone --branch "0.1" https://github.com/ToSchQLB/letter-safe.git ./letter-safe/`
+
+_für Weiterentwicklung:_
+
 `sudo git clone https://github.com/ToSchQLB/letter-safe.git ./letter-safe/`
 
 ### Composer Repos installieren
@@ -21,6 +25,10 @@
 `cd letter-safe`
 
 `sudo composer install --no-dev`
+
+_für Weiterentwicklung:_
+
+`sudo composer install`
 
 ### Datenbank anlegen
 

@@ -12,7 +12,7 @@
 
 ### Repo clonen
 
-`sudo git clone --branch "0.1" https://github.com/ToSchQLB/letter-safe.git ./letter-safe/`
+`sudo git clone --branch "0.1.1" https://github.com/ToSchQLB/letter-safe.git ./letter-safe/`
 
 _für Weiterentwicklung:_
 

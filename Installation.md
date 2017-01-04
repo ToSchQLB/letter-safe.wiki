@@ -41,3 +41,11 @@ _für Weiterentwicklung:_
 ### Datenbank erstellen
 
 `php yii migrate`
+
+### Verarbeitung via cronjob
+
+`sudo crontab -e`
+
+_folgende Zeile am Ende einfügen:_
+
+`* * * * * php /var/www/html/letter-safe/yii queue/execute > /dev/null 2>&1 &`

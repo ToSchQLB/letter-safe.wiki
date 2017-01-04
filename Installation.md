@@ -1,6 +1,6 @@
 ### Pakete installieren:
 
-`sudo apt-get install apache2 libapache2-mod-php7.0 php7.0 php-imagick php7.0-mysql php7.0-curl php7.0-mbstring php7.0-dom  mysql-server git tesseract-ocr tesseract-ocr-deu imagemagick poppler-utils composer`
+`sudo apt-get install apache2 libapache2-mod-php7.0 php7.0 php-imagick php7.0-mysql php7.0-curl php7.0-mbstring php7.0-dom  mysql-server git tesseract-ocr tesseract-ocr-deu imagemagick poppler-utils composer zip unzip`
 
 ### Composer Asset Plugin Installieren
 

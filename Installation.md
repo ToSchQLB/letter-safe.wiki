@@ -16,11 +16,11 @@
 
 ### Composer Repos installieren
 
+`sudo chown -R www-data:www-data letter-safe`
+
 `cd letter-safe`
 
-`sudo composer install`
-
-`sudo chown -R www-data:www-data letter-safe`1. 
+`sudo composer install --no-dev`
 
 ### Datenbank anlegen
 
@@ -28,34 +28,8 @@
 
 ### Datenbank konfigurieren
 
-`sudo wget http://toschqlb.alfahosting.org/letter-safe/config.zip`
-
-`sudo unzip config.zip`
-
-`sudo unlink config.zip`
-
 `sudo nano config/db.php`
 
 ### Datenbank erstellen
-
-`sudo wget http://toschqlb.alfahosting.org/letter-safe/yii`
-
-`sudo mkdir runtime`
-
-`sudo mkdir runtime/logs`
-
-`sudo mkdir runtime/cache`
-
-`sudo mkdir web/assets`
-
-`sudo mkdir vendor/bower`
-
-`sudo mkdir vendor/bower/jquery`
-
-`sudo mkdir vendor/bower/jquery/dist`
-
-`sudo mkdir vendor/bower/bootstrap`
-
-`sudo mkdir vendor/bower/bootstrap/dist`
 
 `php yii migrate`
